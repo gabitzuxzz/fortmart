@@ -1,0 +1,39 @@
+# Netlify Configuration for FortMart
+
+[build]
+  # No build step needed - just serve the app as-is
+  command = "echo 'FortMart ready for deployment'"
+  publish = "."
+
+# Redirects for SPA (Single Page Application)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    X-XSS-Protection = "1; mode=block"
+
+[context.production]
+  environment = { NODE_ENV = "production" }
+
+[context.development]
+  environment = { NODE_ENV = "development" }
+
+# Environment variables needed for production
+# Set these in Netlify dashboard: Settings → Environment variables
+
+# [env]
+#   DISCORD_TOKEN = ""
+#   DISCORD_CLIENT_ID = ""
+#   GUILD_ID = ""
+#   ADMIN_USER_ID = ""
+#   DISCORD_OAUTH_SECRET = ""
+#   PANEL_PORT = "3000"
+#   NODE_ENV = "production"

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "test",
+    "name": "test",
+    "description": "test",
+    "imageUrl": "/uploads/product-1764528466234-um8yrjyfn.png",
+    "features": [
+      "Email Changeable",
+      "Full Access",
+      "All Platforms Linkable"
+    ],
+    "stock": 111,
+    "status": "available",
+    "createdAt": "2025-11-30T18:18:47.612Z",
+    "updatedAt": "2025-11-30T18:57:31.094Z",
+    "defaultChannel": "1444386127355318452"
+  }
+]

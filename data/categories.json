@@ -1,0 +1,11 @@
+{
+  "buyNowCategories": [
+    {
+      "id": "default",
+      "name": "General Purchase",
+      "description": "General purchase inquiries",
+      "emoji": "🛒",
+      "color": 3498744
+    }
+  ]
+}
